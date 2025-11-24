@@ -1,0 +1,56 @@
+.reviews-section {
+  background: linear-gradient(rgba(20,20,20,0.85), rgba(20,20,20,0.85)),
+    url('https://images.unsplash.com/photo-1464983953574-0892a716854b?auto=format&fit=crop&w=1200&q=80') center/cover no-repeat;
+  padding: 80px 0 60px 0;
+  min-height: 80vh;
+}
+.reviews-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 32px;
+  justify-content: center;
+  margin-top: 40px;
+}
+.review-card {
+  background: #1f1f1f;
+  border: 1px solid #333;
+  border-radius: 10px;
+  box-shadow: 2px 3px 8px rgba(0,0,0,0.4);
+  padding: 32px 24px;
+  max-width: 320px;
+  min-width: 260px;
+  color: #fff;
+  text-align: left;
+  transition: transform 0.2s;
+}
+.review-card:hover {
+  transform: translateY(-6px) scale(1.03);
+  border-color: #1e6d6d;
+}
+.reviewer-name {
+  font-weight: 700;
+  font-size: 1.1rem;
+  margin-bottom: 8px;
+  color: #1e6d6d;
+}
+.review-rating {
+  color: #ffb400;
+  font-size: 1.2rem;
+  margin-bottom: 12px;
+}
+.review-text {
+  font-size: 1rem;
+  color: #eee;
+}
+@media (max-width: 700px) {
+  .reviews-list {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+  .review-card {
+    width: 90%;
+    min-width: unset;
+    max-width: unset;
+  }
+}
